@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-10T07:54:39.632Z",
+ "updatedAt": "2026-12-10T13:43:44.184Z",
  "sources": {
   "jooble": {
    "name": "Jooble (aggregator)",
-   "state": "connected",
-   "lastSync": "2026-12-10T07:54:39.632Z",
+   "state": "error",
+   "message": "HTTP 429",
    "count": 0
   },
   "google_jobs": {
