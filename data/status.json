@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-24T00:54:54.008Z",
+ "updatedAt": "2026-12-24T06:58:18.083Z",
  "sources": {
   "jooble": {
    "name": "Jooble (aggregator)",
    "state": "connected",
-   "lastSync": "2026-12-24T00:54:54.008Z",
+   "lastSync": "2026-12-24T06:58:18.083Z",
    "count": 0
   },
   "google_jobs": {
